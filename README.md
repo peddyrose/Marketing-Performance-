@@ -1,4 +1,4 @@
-# BrightPath Wellness Clinic — Weekly Marketing Report (Week 4)
+# BrightPath Wellness Clinic: Weekly Marketing Report (Week 4)
 
 **Prepared by:** Babatunde Fathia Oyindamola  
 **Role:** IT & Digital Marketing Analyst  
