@@ -10,7 +10,7 @@
 
 The health-screening flyer below represents the campaign creative used to promote the clinic's free health screening offer.
 
-<img width="850" height="470" alt="image" src="Health screening flyer.png" />
+<img width="850" height="490" alt="image" src="Health screening flyer.png" />
 
 ## Week 4 performance at a glance
 
