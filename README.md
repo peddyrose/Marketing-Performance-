@@ -10,13 +10,13 @@
 
 The health-screening flyer below represents the campaign creative used to promote the clinic's free health screening offer.
 
-![BrightPath Wellness Clinic free health screening flyer](images/health-screening-flyer.webp)
+<img width="850" height="470" alt="image" src="Health screening flyer.png" />
 
 ## Week 4 performance at a glance
 
 The performance card highlights the headline results and the contribution from each channel.
 
-![BrightPath Wellness Clinic Week 4 marketing performance card](images/week-4-performance-card.webp)
+<img width="868" height="496" alt="image" src="Performance highlight card.png" />
 
 ## Key metrics snapshot
 
